@@ -1,0 +1,15 @@
+# Ignore build and config files
+.gradle/
+/build/
+/local.properties
+/.idea/
+
+# Kotlin/Java
+**/build/
+
+# Android Studio
+.idea/
+*.iml
+
+# Gradle wrapper
+gradle/wrapper/
